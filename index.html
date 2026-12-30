@@ -21,11 +21,14 @@
   </nav>
   <header id="home" class="hero">
     <div class="container hero-inner">
-      <p class="eyebrow">Hello, I'm Benedict</p>
-      <h1>Software <span class="accent">Developer.</span></h1>
-      <p class="hero-lead">Building the web. Creating responsive, user-friendly applications and solving real-world problems through code.</p>
-      <div class="hero-actions"><a class="btn" href="#contact">Contact Me</a><a class="btn btn-outline" href="#projects">View Projects</a></div>
-      <div class="reactions"><button id="likeBtn" class="like-btn" type="button">👍 Like</button><span id="reactionCount" aria-live="polite">0</span></div>
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm Benedict</p>
+        <h1>Software <span class="accent">Developer.</span></h1>
+        <p class="hero-lead">Building the web. Creating responsive, user-friendly applications and solving real-world problems through code.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Contact Me</a><a class="btn btn-outline" href="#projects">View Projects</a></div>
+      </div>
+      <!-- Replace portrait.svg with your photo, e.g. src="portrait.jpg" -->
+      <img class="hero-photo" src="images\0I8A0288.jpg" width="800" height="1000" alt="Portrait of Benedict Nwanze">
     </div>
   </header>
   <main>
@@ -39,8 +42,13 @@
       <article class="card project"><div class="project-icon" aria-hidden="true">◈</div><h3>E-Commerce Website</h3><p>Modern shopping platform with payment integration.</p><div class="tags"><span>Web Development</span><span>E-Commerce</span></div></article>
       <article class="card project"><div class="project-icon" aria-hidden="true">▦</div><h3>Task Management App</h3><p>Efficient productivity application for teams and individuals.</p><div class="tags"><span>Productivity</span><span>Web Application</span></div></article>
     </div></div></section>
-    <section id="skills" class="section alt"><div class="container"><h2>Technical Skills</h2><div class="skill-grid"><div class="skill-card">HTML5</div><div class="skill-card">CSS3</div><div class="skill-card">JavaScript</div><div class="skill-card">React</div><div class="skill-card">Node.js</div><div class="skill-card">Python</div></div></div></section>
-    <section id="education" class="section"><div class="container"><h2>Education</h2><div class="card"><h3>Brigham Young University</h3><ul class="education-list"><li>B.S. in Software Development (2026)</li><li>A.S. in Software Development (2026)</li><li>Web Development Certificate (2026)</li><li>Web and Computer Programming Certificate (2025)</li></ul></div><div class="card"><h3>BYU-Pathway Worldwide</h3><p>Pathway Connect Certificate (2020)</p></div><a class="btn resume-link" href="resume\Benedict-resume.pdf" download="Benedict-Nwanze-Resume.pdf">Download Resume (PDF)</a></div></section>
+    <section id="skills" class="section alt"><div class="container"><h2>Technical Skills</h2><div class="skill-columns">
+        <div class="skill-group"><h3>Programming Languages</h3><ul><li class="skill-card">Python</li><li class="skill-card">JavaScript</li><li class="skill-card">C#</li><li class="skill-card">HTML/CSS</li></ul></div>
+        <div class="skill-group"><h3>Frameworks &amp; Libraries</h3><ul><li class="skill-card">Angular</li><li class="skill-card">Node.js</li><li class="skill-card">Express.js</li><li class="skill-card">Bootstrap CSS</li><li class="skill-card">Tailwind CSS</li></ul></div>
+        <div class="skill-group"><h3>Databases</h3><ul><li class="skill-card">MongoDB</li></ul></div>
+        <div class="skill-group"><h3>Tools &amp; Platforms</h3><ul><li class="skill-card">Git</li><li class="skill-card">Figma</li><li class="skill-card">RESTful APIs</li><li class="skill-card">Code Review</li><li class="skill-card">Debugging</li></ul></div>
+      </div></div></section>
+    <section id="education" class="section"><div class="container"><h2>Education</h2><div class="card"><h3>Brigham Young University</h3><ul class="education-list"><li>B.S. in Software Development (2026)</li><li>A.S. in Software Development (2026)</li><li>Web Development Certificate (2026)</li><li>Web and Computer Programming Certificate (2025)</li></ul></div><div class="card"><h3>BYU-Pathway Worldwide</h3><p>Pathway Connect Certificate (2020)</p></div><a class="btn resume-link" href="resume/Benedict-resume.pdf" download="Benedict-Nwanze-Resume.pdf">Download Resume (PDF)</a></div></section>
     <section id="contact" class="section contact alt"><div class="container"><h2>Let's Work Together</h2><p>I'm open to new opportunities, exciting projects and collaborations. Feel free to reach out.</p><p><a class="contact-link" href="mailto:nzee987@gmail.com">nzee987@gmail.com</a></p><p><a class="contact-link" href="https://linkedin.com/in/benedict-nwanze-1aaa561a0" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a></p><button id="contactBtn" class="btn" type="button">Let's Work Together</button></div></section>
   </main>
   <footer><p>© 2026 Benedict Nwanze. All rights reserved.</p><p>Software Developer</p></footer>

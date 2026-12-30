@@ -64,16 +64,6 @@ document.addEventListener("DOMContentLoaded", () => {
     sections.forEach(section => activeObserver.observe(section));
   }
 
-  const likeButton = document.getElementById("likeBtn");
-  const count = document.getElementById("reactionCount");
-  let likes = 0;
-  likeButton?.addEventListener("click", () => {
-    likes += 1;
-    if (count) count.textContent = String(likes);
-    likeButton.classList.add("liked");
-    window.setTimeout(() => likeButton.classList.remove("liked"), 250);
-  });
-
   document.getElementById("contactBtn")?.addEventListener("click", () => {
     window.location.href = "mailto:nzee987@gmail.com";
   });
